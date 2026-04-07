@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registrasi</title>
+  <link rel="stylesheet" href="css/design.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="card">
+
+    <h2>CREATE ACCOUNT</h2>
+
+    <input id="user" type="text" placeholder="Buat Username">
+    <input id="pass" type="password" placeholder="Buat Password">
+
+    <button onclick="daftar()">DAFTAR</button>
+
+    <p class="login-link">
+      Sudah punya akun? <a href="login.html">Login</a>
+    </p>
+
+  </div>
+
+</div>
+
+<script>
+function daftar() {
+  if (user.value === "" || pass.value === "") {
+    alert("Isi semua data!");
+    return;
+  }
+
+  localStorage.setItem("username", user.value);
+  localStorage.setItem("password", pass.value);
+
+  alert("Akun berhasil dibuat 😎");
+  window.location.href = "login.html";
+}
+</script>
+
+</body>
+</html>
